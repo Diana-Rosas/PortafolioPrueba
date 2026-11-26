@@ -1,0 +1,6 @@
+{
+  "name": "Valeria Nogueira — Portafolio",
+  "description": "Portafolio interactivo de ilustración editorial, arte generativo y código creativo con simulación orbital 3D en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
